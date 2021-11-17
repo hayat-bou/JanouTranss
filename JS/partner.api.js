@@ -21,7 +21,6 @@ $('#partner-forms').submit(async e => {
         { data[n.name] = n.value }
     );
 
-    console.log(data);
     const email_obj ={
         partner_company: data.company,
         firstName: data.firstName,
