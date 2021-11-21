@@ -510,6 +510,36 @@
         -ms-flex-direction: row;
             flex-direction: row;
   }
+  .footer_section .ftr-list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .footer_section .ftr-list .ftr-list-item {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
 }
 
 .contact-area {
@@ -1138,6 +1168,11 @@ ul, ul:after, a:before {
       -ms-flex-align: start !important;
           align-items: start !important;
   margin-left: 1.5rem;
+}
+
+.slick-slider .slick-track, .slick-slider .slick-list {
+  width: 100%;
+  height: 100%;
 }
 
 .l-home {
@@ -1798,6 +1833,23 @@ ul, ul:after, a:before {
 .l-home .presentation_area .block__grid .block4 .block-body .block-content, .l-home .presentation_area .block__grid .block2 .block-body .block-content {
   padding: 2.5rem;
   text-align: center;
+  position: relative;
+}
+
+.l-home .presentation_area .block__grid .block4 .block-body .block-content .block-content-img, .l-home .presentation_area .block__grid .block2 .block-body .block-content .block-content-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.l-home .presentation_area .block__grid .block4 .block-body .block-content .block-content-img img, .l-home .presentation_area .block__grid .block2 .block-body .block-content .block-content-img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .l-home .presentation_area .block__grid .block4 .block-body .block-content h2, .l-home .presentation_area .block__grid .block2 .block-body .block-content h2 {
@@ -1891,25 +1943,26 @@ ul, ul:after, a:before {
   -ms-grid-column: 2;
   grid-area: block2;
   position: relative;
+  width: 100%;
+  height: 100%;
 }
 
-.l-home .presentation_area .block__grid .block2 .block_img_wrapper {
+.l-home .presentation_area .block__grid .block2 .block-wrapper-imgs {
   position: absolute;
   top: 0;
   left: 0;
-  bottom: 0;
   width: 100%;
-  min-height: 100%;
+  height: 100%;
 }
 
-.l-home .presentation_area .block__grid .block2 .block_img_wrapper img {
+.l-home .presentation_area .block__grid .block2 .block-wrapper-imgs img {
   width: 100%;
   min-height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
 }
 
-.l-home .presentation_area .block__grid .block2 .block_img_wrapper .btn_controller {
+.l-home .presentation_area .block__grid .block2 .btn_controller {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -1936,7 +1989,7 @@ ul, ul:after, a:before {
   z-index: 10;
 }
 
-.l-home .presentation_area .block__grid .block2 .block_img_wrapper .btn_controller .bx-play, .l-home .presentation_area .block__grid .block2 .block_img_wrapper .btn_controller .bx-pause {
+.l-home .presentation_area .block__grid .block2 .btn_controller .bx-play, .l-home .presentation_area .block__grid .block2 .btn_controller .bx-pause {
   color: #e75541;
   font-size: 3rem;
 }
@@ -2039,13 +2092,14 @@ ul, ul:after, a:before {
     color: #fff;
   }
   .l-home .show_case_area .hero_wrapper .show_case_content h1 {
-    font-size: 37px;
+    font-size: 30px;
   }
   .l-home .show_case_area .hero_wrapper .show_case_content p {
     font-size: 19px;
   }
   .l-home .show_case_area .hero_wrapper .show_case_content .contact_btn {
-    padding: 10px 30px;
+    padding: 10px 35px;
+    margin-bottom: 1.3rem;
   }
   .l-home .show_case_area .hero_wrapper .arrow_wrapper {
     margin-top: 3.5rem;
@@ -2078,6 +2132,10 @@ ul, ul:after, a:before {
   .l-home .presentation_area .block__grid .block2 .block-body .block-content .icon-wrapper {
     width: 60px;
     height: 60px;
+  }
+  .l-home .presentation_area .block_grid .block2 .block-wrapper-imgs .slick-list {
+    width: 100%;
+    height: 100%;
   }
   .l-home .presentation_area .block__grid .block3 .block__content .block-body .readMore-btn {
     padding: 10px 20px;

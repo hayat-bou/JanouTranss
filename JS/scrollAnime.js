@@ -152,7 +152,7 @@ $(".turnOver-slider").slick({
 // LOCATIONS SLIDER ANIMATION
 $(".locations-banners-slider").slick({
   infinite: true,
-  dots: true,
+  dots: false,
   slidesToShow: 1,
   slidesToScroll: 1,
   centerMode: false,

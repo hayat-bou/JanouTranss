@@ -108,4 +108,12 @@
     .footer_section .sci_area .nav-item {
         @include displayed(space-between, row);
     }
+
+    .footer_section .ftr-list {
+        @include displayed(center, column);
+
+        .ftr-list-item {
+            @include displayed(center, column)
+        }
+    }
 }

@@ -117,7 +117,7 @@
                             </div>
                             <div class="form-row">
                                 <div class="form-group col-md-12">
-                                  <input type="text" class="form-control input-field" name="rue" placeholder="Rue*" required>
+                                  <input type="text" class="form-control input-field" name="rue" placeholder="Street*" required>
                                 </div>
                             </div>
                             <div class="form-row">
@@ -125,13 +125,14 @@
                                   <input type="text" class="form-control input-field" name="code_postal" placeholder="Code Postal*" required>
                                 </div>
                                 <div class="form-group col-md-6">
-                                    <input type="text" class="form-control input-field" name="lien" placeholder="Lien*" required>
+                                    <input type="text" class="form-control input-field" name="lien" placeholder="Address*" required>
                                 </div>
                             </div>
                             <div class="form-row">
                                 <div class="form-group col-md-12">
-                                <select name="country" class="form-control input-field" id="countries_list" required>
-                                </select>
+                                  <input type="text" class="form-control input-field" name="country" placeholder="Country*" required>
+                                <!--<select name="country" class="form-control input-field" id="countries_list" required>
+                                </select>-->
                                 </div>
                             </div>
                     
@@ -165,12 +166,7 @@
                                 </div>
                             </div>
                             <div class="form-row">
-                                <div class="form-group col-md-4">
-                                  <select name="code_area" id="code_areas_list" class="form-control input-field" required>
-                                    
-                                  </select>
-                                </div>
-                                <div class="form-group col-md-8">
+                                <div class="form-group col-md-12">
                                   <input type="text" class="form-control input-field" name="phone_number" id="number" placeholder="Phone Number*" required>
                                 </div>
                             </div>
@@ -272,8 +268,8 @@
         </div>
         <div class="col-md-4">
           <div class="sci_area">
-            <ul class="nav-list">
-              <li class="nav-item">
+            <ul class="nav-list ftr-list">
+              <li class="nav-item ftr-list-item">
                 <!-- LOCATION ICON -->
                 <div class="icon_wrapper">
                   <i class='bx bxs-navigation'></i>
@@ -281,7 +277,7 @@
                 <!-- LOCATION TEXT -->
                 <a href="" class="nav-link no-link">Technopole  Bloc A 2eme etage Bureau 211, Founty, Agadir</a>
               </li>
-              <li class="nav-item">
+              <li class="nav-item ftr-list-item">
                 <!-- PHONE ICON -->
                 <div class="icon_wrapper">
                   <i class='bx bxs-phone'></i>
@@ -289,7 +285,7 @@
                 <!-- PHONE TEXT -->
                 <a href="tel:+212528240015" class="nav-link">+212-528-24-00-15</a>
               </li>
-              <li class="nav-item">
+              <li class="nav-item ftr-list-item">
                 <!-- EMAIL ICON -->
                 <div class="icon_wrapper">
                   <i class='bx bx-envelope'></i>
@@ -297,7 +293,7 @@
                 <!-- EMAIL TEXT -->
                 <a href="mailto:Janoutransport@gmail.com" class="nav-link">contact@janoutransport.com</a>
               </li>
-              <li class="nav-item">
+              <li class="nav-item ftr-list-item">
                 <!-- SOCIAL ICON -->
                 <div class="icon_wrapper">
                   <i class='bx bxl-linkedin'></i>
@@ -335,7 +331,6 @@
 <!-- OWN SCROLL ANIMATION JS FILE  -->
 <script src="./JS/scrollAnime.js"></script>
 <!-- OWN JS FILE  -->
-<script src="./JS/countries.api.js"></script>
 <script src="./JS/partner.api.js"></script>
 <script src="./JS/main.js"></script>
 <script src="./JS/anime.js"></script>

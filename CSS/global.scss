@@ -85,6 +85,12 @@
      margin-left: 1.5rem;
  }
 
+
+ .slick-slider .slick-track, .slick-slider .slick-list {
+     width: 100%;
+     height: 100%;
+ }
+
  // FUNCTIONS SCSS
  // DISPLAY FUNCTION
  @mixin displayed($pos, $dir) {
@@ -619,27 +625,45 @@
                 .block-content {
                     padding: 2.5rem;
                     text-align:center;
+                    position: relative;
 
-                    h2 {
-                        @include fonts($RussOne, 500, 35px, $secondary_clr);
-                    }
-
-                    p {
-                        @include fonts($Rajdhani, 500, 18px, $secondary_clr);
-                    }
-
-                    .icon-wrapper {
-                        width: 90px;
-                        height: 90px;
-                        margin: auto;
-                        margin-bottom: 1.5rem;
-
+                    .block-content-img {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        bottom: 0;
+                        width: 100%;
+                        height: 100%;
+                        
                         img {
-                            height: 100%;
+                            width: 100%;
                             height: 100%;
                             object-fit: cover;
                         }
                     }
+
+    
+                        h2 {
+                            @include fonts($RussOne, 500, 35px, $secondary_clr);
+                        }
+    
+                        p {
+                            @include fonts($Rajdhani, 500, 18px, $secondary_clr);
+                        }
+    
+                        .icon-wrapper {
+                            width: 90px;
+                            height: 90px;
+                            margin: auto;
+                            margin-bottom: 1.5rem;
+    
+                            img {
+                                height: 100%;
+                                height: 100%;
+                                object-fit: cover;
+                            }
+                        }
+                    
                 }
             }
 
@@ -686,40 +710,43 @@
         .block2 {
             grid-area: block2;
             position: relative;
+            width: 100%;
+            height: 100%;
 
-            .block_img_wrapper {
+            .block-wrapper-imgs {
                 position: absolute;
                 top: 0;
                 left: 0;
-                bottom: 0;
                 width: 100%;
-                min-height: 100%;
-                
-                img {
-                    width: 100%;
-                    min-height: 100%;
-                    object-fit: cover;
-                }
-
-                .btn_controller {
-                    position: absolute;
-                    top: 50%;
-                    left: 50%;
-                    transform: translate(-50%, -50%);
-                    width: 70px;
-                    height: 70px;
-                    background:rgba(255,255,255,0.4);
-                    border-radius: 100%;
-                    @include displayed(center, row);
-                    cursor: pointer;
-                    z-index: 10;
-
-                    .bx-play, .bx-pause {
-                        color:rgb(231, 85, 65);
-                        font-size: 3rem;
+                height: 100%;
+                    
+                    img {
+                        width: 100%;
+                        min-height: 100%;
+                        object-fit: cover;
                     }
+                
+            }
+
+            .btn_controller {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: 70px;
+                height: 70px;
+                background:rgba(255,255,255,0.4);
+                border-radius: 100%;
+                @include displayed(center, row);
+                cursor: pointer;
+                z-index: 10;
+
+                .bx-play, .bx-pause {
+                    color:rgb(231, 85, 65);
+                    font-size: 3rem;
                 }
             }
+
         }
 
         .block3 {
@@ -817,7 +844,7 @@
 
     // SHOW CASE AREA TITLE 
     .l-home .show_case_area .hero_wrapper .show_case_content h1 {
-        font-size: 37px;
+        font-size: 30px;
     }
 
     .l-home .show_case_area .hero_wrapper .show_case_content p {
@@ -825,7 +852,8 @@
     }
 
     .l-home .show_case_area .hero_wrapper .show_case_content .contact_btn {
-        padding: 10px 30px;
+        padding: 10px 35px;
+        margin-bottom: 1.3rem;
     }
 
     .l-home .show_case_area .hero_wrapper .arrow_wrapper {
@@ -871,6 +899,11 @@
     .l-home .presentation_area .block__grid .block2 .block-body .block-content .icon-wrapper {
         width: 60px;
         height: 60px;
+    }
+
+    .l-home .presentation_area .block_grid .block2 .block-wrapper-imgs .slick-list {
+        width: 100%;
+        height: 100%;
     }
 
     .l-home .presentation_area .block__grid .block3 .block__content .block-body .readMore-btn {
