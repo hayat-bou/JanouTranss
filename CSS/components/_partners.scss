@@ -33,7 +33,7 @@
 // START STYLING PARTNER PAGE
 .forms-area {
     width: 100%;
-    height: 90vh;
+    min-height: 100vh;
 
     .forms-title {
         @include fonts($RussOne, 500, 35px, $primary_clr);

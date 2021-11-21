@@ -955,7 +955,7 @@
 
 .forms-area {
   width: 100%;
-  height: 90vh;
+  min-height: 100vh;
 }
 
 .forms-area .forms-title {
@@ -2079,6 +2079,9 @@ ul, ul:after, a:before {
 
 /*------ RESPONSIVE VIEWPORT: 360px (MOBILE) -------*/
 @media only screen and (max-width: 650px) {
+  .forms-area {
+    min-height: 100vh;
+  }
   .l-home .navbar .navbar-brand {
     width: 200px;
   }
