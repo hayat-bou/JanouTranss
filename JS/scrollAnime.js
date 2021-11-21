@@ -148,6 +148,19 @@ $(".turnOver-slider").slick({
 });
 
 
+
+// LOCATIONS SLIDER ANIMATION
+$(".locations-banners-slider").slick({
+  infinite: true,
+  dots: true,
+  slidesToShow: 1,
+  slidesToScroll: 1,
+  centerMode: false,
+  autoplay: true,
+  autoplaySpeed: 1500,
+});
+
+
 // MAGIFIQE POP UP ANIMATION
 
 /*$('.magnifique-container').magnificPopup({

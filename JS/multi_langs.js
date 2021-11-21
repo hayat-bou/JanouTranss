@@ -1,7 +1,7 @@
 // MULTI LANGUAGES SART -- CREATING A CLASS 
 const ele_languages = {
     eng: {
-        title: 'Welcome To Janou Transport Company',
+        title: 'Choosing JANOU TRANS as a transporter means choosing professionalism and security for your goods',
         desc: 'We are honored to help you grow your business.',
         btn: 'Contact Us',
         btn1: 'Become Partner',
@@ -38,7 +38,7 @@ const ele_languages = {
         copy_right: 'All rights reserved by Janou Transport',
     },
     esp: {
-        title: 'Bienvenido a Janou Transport Company',
+        title: 'Elegir JANOU TRANS como transportista significa elegir profesionalismo y seguridad para sus bienes',
         desc: 'Nos sentimos honrados de ayudarlo a hacer crecer su negocio.',
         btn: 'Contacta con nosotras',
         btn1: 'Convertirse en socio',
@@ -75,7 +75,7 @@ const ele_languages = {
         copy_right: 'Todos los derechos reservados por Janou Transport',
     },
     fra: {
-        title: 'Bienvenue à la société de transport Janou',
+        title: "Choisir JANOU TRANS comme transporteur, c'est choisir professionnalisme et sécurité pour vos marchandises",
         desc: 'Nous sommes honorés de vous aider à développer votre entreprise.',
         btn: 'Nous contacter',
         btn1: 'Devenir Partenaire',
