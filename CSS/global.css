@@ -494,7 +494,7 @@
 }
 
 /*--------- RESPONSIVE: MOBILE 360px --------*/
-@media only screen and (max-width: 360px) {
+@media only screen and (max-width: 650px) {
   .footer_section .sci_area .nav-item {
     display: -webkit-box;
     display: -ms-flexbox;
