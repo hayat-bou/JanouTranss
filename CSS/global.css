@@ -2002,6 +2002,24 @@ ul, ul:after, a:before {
   -ms-grid-row: 2;
   -ms-grid-column: 1;
   grid-area: block3;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.l-home .presentation_area .block__grid .block3 .block_imgs_wrapper_2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.l-home .presentation_area .block__grid .block3 .block_imgs_wrapper_2 img {
+  width: 100%;
+  min-height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .l-home .presentation_area .block__grid .block4 {

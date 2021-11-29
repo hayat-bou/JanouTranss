@@ -160,6 +160,16 @@ $(".locations-banners-slider").slick({
   autoplaySpeed: 1500,
 });
 
+// TRANS MODEL SLIDER ANIMATION
+$(".trans-model-slider").slick({
+  infinite: true,
+  dots: false,
+  slidesToShow: 1,
+  slidesToScroll: 1,
+  centerMode: false,
+  autoplay: true,
+  autoplaySpeed: 2100,
+});
 
 // MAGIFIQE POP UP ANIMATION
 
