@@ -69,13 +69,15 @@
                 width: 35px;
                 height: 35px;
                 border-radius: 100%;
-                background: hsl( 184, 6%, 95% );
+                //background: hsl( 184, 6%, 95% );
+                background: linear-gradient(45deg, #22526c, #43A3D8);
                 @include displayed(center, column);
                 cursor: pointer;
 
                 .bx {
                     font-size: 21px;
                     transition: 0.4s ease-in-out;
+                    color: #fff;
 
                     &:hover {
                         transform: rotate(360deg);
