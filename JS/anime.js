@@ -69,3 +69,17 @@ ScrollReveal().reveal(".turnOver-slider", {
     origin: "left",
     interval: 1200,
 });
+
+const items = document.querySelectorAll('.actualite_item');
+
+items.forEach(item => {
+  const images = item.querySelectorAll('img');
+  let index = 0;
+
+  setInterval(() => {
+    images.forEach(img => img.style.opacity = 0); // أخفي جميع الصور
+    images[index].style.opacity = 1; // ورِّي الصورة الحالية
+    index = (index + 1) % images.length; // دير loop
+  }, 3000); // كل 3 ثواني تتبدل الصورة
+});
+

@@ -8,7 +8,7 @@
 /*------ SIZE -----*/
 .l-header {
   width: 100%;
-  height: 30vh;
+  height: 20vh;
   background: #000;
   position: relative;
   z-index: 99;
@@ -397,18 +397,20 @@
   font-family: "Gilroy Font Family", sans-serif;
   font-weight: 500;
   font-size: 25px;
+  margin-left: 13px;
   text-transform: uppercase;
-  color: #3599d1;
+  color: #d0de57;
   text-align: left;
 }
 
 .footer_section .navigation_links .nav-link, .footer_section .sci_area .nav-link {
   font-family: "Rajdhani", sans-serif;
   font-weight: 500;
-  font-size: 16px;
+  font-size: 20px;
   text-transform: uppercase;
   color: #F8F8F8;
   text-decoration: none;
+  line-height: 1.3;
   text-align:left;
 }
 
@@ -441,7 +443,7 @@
   width: 35px;
   height: 35px;
   border-radius: 100%;
-  background: linear-gradient(45deg, #22526c, #3599d1);
+  background: #d0de57;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -462,7 +464,7 @@
   font-size: 21px;
   -webkit-transition: 0.4s ease-in-out;
   transition: 0.4s ease-in-out;
-  color: #fff;
+  color: black;
 }
 
 .footer_section .sci_area .nav-item .icon_wrapper .bx:hover {
@@ -484,11 +486,6 @@
   color: #fff;
 }
 
-.footer_section .ftr-copy-right p .bxs-heart {
-  margin-left: 0.5rem;
-  color: #ea553e;
-  font-size: 17px;
-}
 
 /*--------- RESPONSIVE: MOBILE 360px --------*/
 @media only screen and (max-width: 650px) {
@@ -608,7 +605,7 @@
   outline: none;
   margin-top: 1rem;
   border-radius: 24px;
-  background: #22526c;
+  background: linear-gradient(120deg, #22526c, #3599d1);
   font-family: "Rajdhani", sans-serif;
   font-weight: 500;
   font-size: 18px;
@@ -676,7 +673,7 @@
   width: 50px;
   height: 50px;
   border-radius: 100%;
-  background: linear-gradient(20deg, #22526c, #fff);
+  background: linear-gradient(120deg, #22526c, #3599d1);
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -694,7 +691,7 @@
 
 .contact-area .contact-info-wrapper .contact-content .icon_wrapper .bxs-phone, .contact-area .contact-info-wrapper .contact-content .icon_wrapper .bxs-envelope, .contact-area .contact-info-wrapper .contact-content .icon_wrapper .bxs-navigation {
   font-size: 22px;
-  color: #fff;
+  color: white;
 }
 
 .contact-area .contact-info-wrapper .contact-content a {
@@ -737,6 +734,53 @@
   .l-header .navbar .navbar-toggler .bx-grid-alt {
     font-size: 27px;
     color: #fff;
+  }
+}
+.services-slider {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+  margin: 20px auto;
+}
+
+.slider-track {
+  display: flex;
+  gap: 30px; 
+  width: max-content; /* 7 slides × 2 × (width + gap) */
+  animation: scroll 25s linear infinite;
+}
+
+.slide {
+  width: 220px;
+  flex-shrink: 0;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  transition: transform 0.3s;
+}
+
+.slide i {
+  color: white;
+  font-size: 40px;
+  display: block;
+  margin-bottom: 10px;
+  transition: transform 0.5s, color 0.5s, text-shadow 0.5s;
+}
+
+.slide span {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%); /* move by width of 7 slides */
   }
 }
 
@@ -1059,7 +1103,7 @@
   border: none;
   outline: none;
   border-radius: 24px;
-  background: #000;
+  background: #22526c;
   color: #fff;
   font-family: "Rajdhani", sans-serif;
   font-weight: 500;
@@ -1184,36 +1228,18 @@ ul, ul:after, a:before {
 
 .l-home .show_case_area {
   position: relative;
-  width: 100%;
-  min-height: 100vh;
-  z-index: 1;
+  width: 100vw;
+  height: 100vh; /* هادي هي اللي خاصاك */
+  overflow: hidden;
 }
-
-.l-home .show_case_area .video__wrapper {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  top: 0;
-  left: 0;
-  bottom: 0;
-}
-
-.l-home .show_case_area .video__wrapper:before {
-  content: "";
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  top: 0;
-  left: 0;
-  background: rgba(0, 0, 0, 0.5);
-}
-
+.l-home .show_case_area .video__wrapper img,
 .l-home .show_case_area .video__wrapper video {
-  width: 100%;
-  height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  object-position: center;
 }
+
 
 .l-home .show_case_area .img_holder {
   position: absolute;
@@ -1226,7 +1252,7 @@ ul, ul:after, a:before {
   overflow: hidden;
 }
 
-.l-home .show_case_area .img_holder:before {
+.l-home .show_case_area .video__wrapper:before {
   content: "";
   background: rgba(0, 0, 0, 0.5);
   width: 100%;
@@ -1245,6 +1271,17 @@ ul, ul:after, a:before {
   background-attachment: fixed;
   background-position: center;
 }
+
+.l-home .show_case_area .video__wrapper {
+  position: absolute;
+  top: 0;
+  background: rgba(82, 39, 39, 0.9);
+  left: 0;
+  width: 100vw;   /* كامل عرض الشاشة */
+  height: 100vh;  /* كامل طول الشاشة */
+  z-index: 0;     /* باش يبقى الخلفية تحت المحتوى */
+}
+
 
 .l-home .show_case_area .hero_wrapper {
   height: 100vh;
@@ -1325,7 +1362,7 @@ ul, ul:after, a:before {
 
 .l-home .show_case_area .hero_wrapper .arrow_wrapper {
   position: absolute;
-  bottom: 2.5rem;
+  bottom: 4.6rem;
   z-index: 10;
   width: 50px;
   height: 50px;
@@ -1481,12 +1518,37 @@ ul, ul:after, a:before {
   color: #fff;
 }
 
-.l-home .navbar .dropdown-menu > .dropdown-item {
+.navbar .dropdown-menu {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 0;
+}
+
+.navbar .dropdown-menu > .dropdown-item {
   font-family: "Rajdhani", sans-serif;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 15px;
   text-transform: uppercase;
-  color: #000;
+  color: #333;
+  padding: 12px 18px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  background: linear-gradient(to right, #ffffff, #f9f9f9);
+  transition: all 0.3s ease;
+}
+
+/* تأثير hover جميل */
+.navbar .dropdown-menu > .dropdown-item:hover {
+  background: linear-gradient(to right, #22526c, #3b8ba8);
+  color: #fff;
+  letter-spacing: 1px;
+  transform: translateX(3px);
+}
+
+/* نحيد الخط من آخر عنصر */
+.navbar .dropdown-menu > .dropdown-item:last-child {
+  border-bottom: none;
 }
 
 .l-home .navbar .multi_lng_area {
@@ -1684,25 +1746,88 @@ ul, ul:after, a:before {
   background: rgba(0, 0, 0, 0.1);
 }
 
+/* Grid principale */
 .l-home .presentation_area .block__grid {
   width: 100%;
-  display: -ms-grid;
   display: grid;
-  -ms-grid-columns: (1fr)[2];
-      grid-template-columns: repeat(2, 1fr);
-  -ms-grid-rows: (35rem)[3];
-      grid-template-rows: repeat(3, 35rem);
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(4, 35rem); /* نفس الطول العام */
+  grid-template-areas:
+    "block1 block2"
+    "block3 block4"
+    "actualite actualite"
+    "block5 block5";
   gap: 0;
-      grid-template-areas: "block1 block2"
- "block3 block4"
- "block5 block5";
-  /*.block5 {
-            grid-area: block5;
-        }*/
-  /*.block6 {
-            background: rgb(226, 92, 137);
-        }*/
 }
+
+/* Section Actualité */
+
+.actualite_title_wrapper {
+  width: 100%;            /* parent كامل العرض */
+  text-align: center;     /* نص فالنص */
+}
+
+.actualite_title {
+  display: inline-block;
+  background-color: #fff;
+  margin-bottom: 20px;
+  padding: 10px ;
+  border-radius: 12px;
+  font-size: 2rem;
+  font-weight: 400;
+  color: #000;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+
+.l-home .presentation_area .block__grid .actualite_blocks_fixed {
+  grid-area: actualite;
+  display: block;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0; /* زدنا شوية space فوق وتحت */
+  z-index: 5;
+  position: relative;
+}
+
+.actualite_grid {
+  display: flex;
+  justify-content: center;
+  gap: 0.2rem;
+}
+
+.actualite_item {
+  width: 475px; /* زيدنا الحجم */
+  height: 400px; /* زيدنا الطول */
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* ظل خفيف */
+}
+
+.actualite_item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  transition: opacity 1s ease-in-out, transform 0.5s ease;
+}
+
+/* تأثير تنقل الصور */
+.actualite_item img:not(:first-child) {
+  opacity: 0;
+}
+
+/* تأثير عند المرور */
+.actualite_item:hover img:first-child {
+  opacity: 0;
+}
+
+.actualite_item:hover img:last-child {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
 
 .l-home .presentation_area .block__grid .block1, .l-home .presentation_area .block__grid .block3, .l-home .presentation_area .block__grid .block4, .l-home .presentation_area .block__grid .block5, .l-home .presentation_area .block__grid .block2 {
   -ms-grid-row: 1;
@@ -2126,7 +2251,7 @@ ul, ul:after, a:before {
     margin-bottom: 1.3rem;
   }
   .l-home .show_case_area .hero_wrapper .arrow_wrapper {
-    margin-top: 3.5rem;
+    margin-top: 8rem;
   }
   .l-home .banner_section .banner_content {
     width: 25rem;
@@ -2137,13 +2262,15 @@ ul, ul:after, a:before {
     text-align: center;
   }
   .l-home .presentation_area .block__grid {
-    -ms-grid-rows: (25rem)[5];
-        grid-template-rows: repeat(5, 25rem);
-        grid-template-areas: "block1 block1"
- "block2 block2"
- "block3 block3"
- "block4 block4"
- "block5 block5";
+    grid-template-columns: 1fr !important;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "block1"
+      "block2"
+      "block3"
+      "block4"
+      "actualite"
+      "block5";
   }
   .l-home .presentation_area .block__grid .block__grid .block1 .block__content .block-body, .l-home .presentation_area .block__grid .block3 .block__content .block-body {
     font-size: 31px;
@@ -2193,4 +2320,4 @@ ul, ul:after, a:before {
     color: #fff;
   }
 }
-/*# sourceMappingURL=global.css.map */
+

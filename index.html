@@ -36,6 +36,8 @@ professionalism and security for your goods">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css">
   <!-- OWN CSS FILE  -->
   <link rel="stylesheet" href="./CSS/global.css">
+  <!-- FONTAWESOME ICONS CSS  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <title>Janou Transport || Accueille</title>
 </head>
 
@@ -75,9 +77,11 @@ professionalism and security for your goods">
                 <div class="dropdown-menu bg-light drop-bg" aria-labelledby="navbarDropdown">
                   <a class="dropdown-item" href="transport-routier.html" id="dp-link1" style="color: #000;">Transport routier</a>
                   <a class="dropdown-item" href="frigofrique.html" id="dp-link2" style="color: #000;">Frigorifique</a>
-                  <div class="dropdown-divider"></div>
                   <a class="dropdown-item" href="transport-de-legume.html" id="dp-link3" style="color: #000;">Transport de legume</a>
-                    <a class="dropdown-item" href="transport-adr.html" id="dp-link4" style="color: #000;">Transport ADR</a>
+                  <a class="dropdown-item" href="transport-adr.html" id="dp-link4" style="color: #000;">Transport ADR</a>
+                  <a class="dropdown-item" href="transport-aérien.html" id="dp-link1" style="color: #000;">Transport Aérien</a>
+                  <a class="dropdown-item" href="logistique-douane.html" id="dp-link1" style="color: #000;">Logistique douane</a>
+                  <a class="dropdown-item" href="logistique-maritime.html" id="dp-link1" style="color: #000;">Logistique Maritime</a>
                 </div>
               </li>
               <li class="nav-item">
@@ -105,7 +109,7 @@ professionalism and security for your goods">
                 </li>
                 <li class="nav-item">
                   <div class="flg-wrapper">
-                    <img src="./Assets/SVG/spain-flag.png" alt="ESP" class="img-fluid">
+                    <img src="./Assets/SVG/spain.png" alt="ESP" class="img-fluid">
                   </div>
                   <button class="btn lng-btn" id="esp">Espain</button>
                 </li>
@@ -127,12 +131,11 @@ professionalism and security for your goods">
                     <img src="./Assets/IMAGES/helicopter.webp" alt="Helicopter" class="img-responsive">
                     <img src="./Assets/IMAGES/truck-2.webp" alt="Truck2" class="img-responsive">
                   </div>-->
-      <div class="video__wrapper">
-        <video autoplay loop id="trailer_video1" poster="">
-          <source src="https://res.cloudinary.com/janou-trans/video/upload/v1638999716/FIN_00_zb1l04.mp4" type="video/mp4">
-        </video>
-      </div>
+                  
       <div class="container hero_wrapper">
+         <div class="video__wrapper">
+        <img src="./Assets/IMAGES/JanouTrans.jpg" alt="Janou Trans" class="img-fluid">
+      </div>
         <div class="row">
           <div class="col-md-12">
             <div class="show_case_content show-case-anime">
@@ -152,6 +155,24 @@ professionalism and security for your goods">
         <a class="arrow_wrapper" href="#bannerArea">
           <i class='bx bxs-down-arrow'></i>
         </a>
+      </div>
+    </div>
+    <div class="services-slider">
+      <div class="slider-track">
+        <div class="slide"><i class="fa-solid fa-truck"></i><span>Transport Routier</span></div>
+        <div class="slide"><i class="fa-solid fa-snowflake"></i><span>Frigorifique</span></div>
+        <div class="slide"><i class="fa-solid fa-plane"></i><span>Transport Aérien</span></div>
+        <div class="slide"><i class="fa-solid fa-ship"></i><span>Logistique Maritime</span></div>
+        <div class="slide"><i class="fa-solid fa-carrot"></i><span>Transport de Légume</span></div>
+        <div class="slide"><i class="fa-solid fa-triangle-exclamation"></i><span>Transport ADR</span></div>
+    
+        <!-- Duplicates for smooth infinite loop -->
+        <div class="slide"><i class="fa-solid fa-truck"></i><span>Transport Routier</span></div>
+        <div class="slide"><i class="fa-solid fa-snowflake"></i><span>Frigorifique</span></div>
+        <div class="slide"><i class="fa-solid fa-plane"></i><span>Transport Aérien</span></div>
+        <div class="slide"><i class="fa-solid fa-ship"></i><span>Logistique Maritime</span></div>
+        <div class="slide"><i class="fa-solid fa-carrot"></i><span>Transport de Légume</span></div>
+        <div class="slide"><i class="fa-solid fa-triangle-exclamation"></i><span>Transport ADR</span></div>
       </div>
     </div>
     <!-- START PRESENTATION  GRID SECTION -->
@@ -178,12 +199,13 @@ professionalism and security for your goods">
             </div>
           </div>
         </div>
+        
         <div class="block2">
           <!-- IMAGES SLIDER BLOCK LAYER -->
                   <div class="block-wrapper-imgs locations-banners-slider">
-                        <img src="./Assets/IMAGES/loc-1.JPG" alt="Janou Trans" class="img-fluid">
-                        <img src="./Assets/IMAGES/loc-2.JPG" alt="Janou Trans" class="img-fluid">
-                        <img src="./Assets/IMAGES/loc-3.JPG" alt="Janou Trans" class="img-fluid">
+                        <img src="./Assets/IMAGES/cabotage5.png" alt="Janou Trans" class="img-fluid">
+                        <img src="./Assets/IMAGES/cabotage5.png" alt="Janou Trans" class="img-fluid">
+                        <img src="./Assets/IMAGES/cabotage5.png" alt="Janou Trans" class="img-fluid">
                   </div>
                   <div class="block__content">
                     <!-- BLOCK HEAD -->
@@ -309,11 +331,30 @@ professionalism and security for your goods">
             </div>
           </div>
         </div>
-        <div class="block5">
-          <!-- VIDEO BLOCK LAYER -->
+        <section class="actualite_blocks_fixed">
+          <div class="actualite_title_wrapper">
+    <h2 class="actualite_title">Actualités</h2>
+  </div>
+          <div class="actualite_grid">
+            <div class="actualite_item">
+              <img src="./Assets/IMAGES/ship-cargo.jpg" alt="Actualite 1">
+              <img src="./Assets/IMAGES/Trans-Model-6.jpg" alt="Actualite 2">
+            </div>
+            <div class="actualite_item">
+              <img src="./Assets/IMAGES/Trans-Model-3.jpg" alt="Actualite 3">
+              <img src="./Assets/IMAGES/Trans-Model-2.jpg" alt="Actualite 4">
+            </div>
+            <div class="actualite_item">
+              <img src="./Assets/IMAGES/Trans-Model-5.jpg" alt="Actualite 5">
+              <img src="./Assets/IMAGES/Trans-Model-4.jpg" alt="Actualite 6">
+            </div>
+          </div>
+        </section>
+          <div class="block5">
+            <!-- VIDEO BLOCK LAYER -->
           <div class="block_video_wrapper">
             <video loop id="trailer_video2">
-              <source src="https://res.cloudinary.com/janou-trans/video/upload/v1638999716/FIN_00_zb1l04.mp4" type="video/mp4">
+              <source src="Assets/IMAGES/video.mp4" type="video/mp4">
             </video>
             <!-- VIDEO BTN CONTROLLER -->
             <div class="btn_controller" id="btnController2">
@@ -395,94 +436,106 @@ professionalism and security for your goods">
       </div>
     </section>
   </main>
-  <!-- START FOOTER SECTINO -->
+  <!-- FOOTER  -->
   <footer class="footer_section"  style="background-color: #01405c; color: white; padding-top: 40px;">
-    <div class="container-fluid">
-      <div class="row">
-        <div class="col-md-4">
-          <div class="navigation_links" style=" margin: 10px;">
-            <h3 class="ftr-label" id="links">Links</h3>
-            <ul class="nav-list">
-              <li class="nav-item">
-                <a class="nav-link" href="#" id="home-link" style="display: block;">Accueille<span class="sr-only">(current)</span></a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="contact.html" id="contact-link" style="display: block;">Space Client</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Services</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="about.html" id='about-link' style="display: block;">à propos de nous</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="navigation_links">
-            <h3 class="ftr-label" id="services">Services</h3>
-            <ul class="nav-list">
-              <li class="nav-item">
-                <a class="nav-link" href="transport-routier.html">Transport de Routier<span class="sr-only">(current)</span></a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="frigofrique.html">Frigorifique</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="transport-de-legume.html">Transport de legume</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="transport-adr.html">Transport ADR</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="sci_area">
-            <ul class="nav-list ftr-list">
-              <li class="nav-item ftr-list-item">
-                <!-- LOCATION ICON -->
-                <div class="icon_wrapper">
-                  <i class='bx bxs-navigation'></i>
-                </div>
-                <!-- LOCATION TEXT -->
-                <a href="" class="nav-link no-link">Technopole  Bloc A 2eme etage Bureau 211, Founty, Agadir</a>
-              </li>
-              <li class="nav-item ftr-list-item">
-                <!-- PHONE ICON -->
-                <div class="icon_wrapper">
-                  <i class='bx bxs-phone'></i>
-                </div>
-                <!-- PHONE TEXT -->
-                <a href="tel:+212528240015" class="nav-link">+212-528-24-00-15</a>
-              </li>
-              <li class="nav-item ftr-list-item">
-                <!-- EMAIL ICON -->
-                <div class="icon_wrapper">
-                  <i class='bx bx-envelope'></i>
-                </div>
-                <!-- EMAIL TEXT -->
-                <a href="mailto:contact@janoutransport.com" class="nav-link">contact@janoutransport.com</a>
-              </li>
-              <li class="nav-item ftr-list-item">
-                <!-- SOCIAL ICON -->
-                <div class="icon_wrapper">
-                  <i class='bx bxl-linkedin'></i>
-                </div>
-                <!-- LINKEDIN TEXT -->
-                <a href="https://fr.linkedin.com/company/janou-transport-sarl" target="_blank"
-                  class="nav-link">@JanouTransport.sarl</a>
-              </li>
-            </ul>
-          </div>
+    <path fill="#fff" fill-opacity="1"
+      d="M0,128L80,154.7C160,181,320,235,480,218.7C640,203,800,117,960,101.3C1120,85,1280,139,1360,165.3L1440,192L1440,0L1360,0C1280,0,1120,0,960,0C800,0,640,0,480,0C320,0,160,0,80,0L0,0Z">
+    </path>
+  </svg>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-4">
+        <div class="navigation_links">
+          <h3 class="ftr-label" id="ftr-links">Links</h3>
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a class="nav-link" href="/">Accueille<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Space client</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="more-services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">à propos de nous</a>
+            </li>
+          </ul>
         </div>
       </div>
-      <div class="ftr-copy-right">
-        <p> <span id="copy-right">Tous droits réservés par JanouTransport</span></p>
+      <div class="col-md-4">
+        <div class="navigation_links">
+          <h3 class="ftr-label" id="ftr-services">Services</h3>
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a class="nav-link" href="transport-routier.html">Transport de Routier<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="frigofrique.html">Frigorifique</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="transport-de-legume.html">Transport de legume</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="transport-adr.html">Transport ADR</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="transport-aérien.html">Transport Aérien</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="logistique-maritime.html">Logistique Maritime</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="logistique-douane.html">Logistique Douane</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="sci_area">
+          <ul class="nav-list ftr-list">
+            <li class="nav-item ftr-list-item">
+              <!-- LOCATION ICON -->
+              <div class="icon_wrapper">
+                <i class='bx bxs-navigation'></i>
+              </div>
+              <!-- LOCATION TEXT -->
+              <a href="" class="nav-link no-link">Technopole  Bloc A 2eme etage Bureau 211, Founty, Agadir</a>
+            </li>
+            <li class="nav-item ftr-list-item">
+              <!-- PHONE ICON -->
+              <div class="icon_wrapper">
+                <i class='bx bxs-phone'></i>
+              </div>
+              <!-- PHONE TEXT -->
+              <a href="tel:+212528240015" class="nav-link">+212-528-24-00-15</a>
+            </li>
+            <li class="nav-item ftr-list-item">
+              <!-- EMAIL ICON -->
+              <div class="icon_wrapper">
+                <i class='bx bx-envelope'></i>
+              </div>
+              <!-- EMAIL TEXT -->
+              <a href="mailto:Janoutransport@gmail.com" class="nav-link">contact@janoutransport.com</a>
+            </li>
+            <li class="nav-item ftr-list-item">
+              <!-- SOCIAL ICON -->
+              <div class="icon_wrapper">
+                <i class='bx bxl-linkedin'></i>
+              </div>
+              <!-- LINKEDIN TEXT -->
+              <a href="https://fr.linkedin.com/company/janou-transport-sarl" target="_blank"
+                class="nav-link">@JanouTransport.sarl</a>
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
-  </footer>
+    <div class="ftr-copy-right">
+      <p>Tous droits réservés par JanouTransport</p>
+    </div>
+  </div>
+</footer>
   <!-- Bootstrap 5  JS (CDN) -->
   <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
     integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
